@@ -4,7 +4,11 @@
   "license": "MIT",
   "scripts": {},
   "private": true,
-  "dependencies": {},
+  "dependencies": {
+    "@astrojs/starlight": "^0.35.2",
+    "astro": "^5.6.1",
+    "sharp": "^0.34.2"
+  },
   "devDependencies": {
     "@nx/js": "21.4.1",
     "@swc-node/register": "~1.9.1",
